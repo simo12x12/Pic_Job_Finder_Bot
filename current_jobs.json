@@ -1,5 +1,5 @@
 {
-  "last_check": "01/12/2026 17:16",
+  "last_check": "02/12/2026 14:54",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -86,12 +86,7 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": [
-        {
-          "title": "Proc. 32 PC SPP 03 - Supporto tecnico Area SPP",
-          "url": "https://www.bmti.it/wp-content/uploads/2026/11/Proc.-32_PC_SPP_03.pdf"
-        }
-      ]
+      "items": []
     },
     "sace": {
       "label": "SACE",
