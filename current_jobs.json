@@ -1,5 +1,5 @@
 {
-  "last_check": "02/12/2026 14:54",
+  "last_check": "03/12/2026 17:08",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -11,10 +11,6 @@
       "label": "inPA",
       "status": "ok",
       "items": [
-        {
-          "title": "Funzionario settore della comunicazione e dell'informazione",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e8fdb2e482a1447fa917334ad959cb26"
-        },
         {
           "title": "Addetto all'Ufficio stampa e alla comunicazione",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6b8849606d8f485c970b89deb2c01a2e"
@@ -36,7 +32,12 @@
     "eutalia": {
       "label": "Eutalia",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Avviso per la selezione di n. 1 professionista per il supporto a Sogei S.p.A. in materia di sanità digitale nell’ambito del PNRR [SOG109_03.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-n-1-professionista-per-il-supporto-a-sogei-s-p-a-in-materia-di-sanita-digitale-nellambito-del-pnrr-sog109_03-12-2026/"
+        }
+      ]
     },
     "consip": {
       "label": "Consip",
@@ -86,7 +87,12 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 32 PC SPP 03 - Supporto tecnico Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/11/Proc.-32_PC_SPP_03.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
