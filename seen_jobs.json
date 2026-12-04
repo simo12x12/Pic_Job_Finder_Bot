@@ -8,6 +8,7 @@
         "/job/IT---Roma---Monte-Grappa/Referente-relazioni-con-le-Istituzioni-centrali_R0034443",
         "/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081",
         "/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430",
+        "/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540",
         "/job/IT---Roma---Via-Laurentina/CYS-Cyber-Proposal-Engineer-GCSC_R0023732",
         "/job/IT---Roma---Via-Tiburtina--KM12400/BID-MANAGER_R0029495",
         "/job/IT---Roma---Via-Tiburtina--KM12400/Marketing---Sales-Manager_R0026004",
@@ -280,9 +281,11 @@
         "formez:426ba5cfe95821c613648c65",
         "formez:4a85ec2ce6cbb5eca065e956",
         "formez:4ae29608be65b28cf5d20dd1",
+        "formez:4b68f9ec739da89945570713",
         "formez:5d644819ad00fb2e60020ae5",
         "formez:5e7dc927604535aae2fca0a1",
         "formez:665883b36277a57cb2ad9bad",
+        "formez:671956884990d415c981c3c9",
         "formez:679f06aa915bed93afef418b",
         "formez:685724d74394ee350380d2d8",
         "formez:6aa21c23a8fd61fdc15a4321",
@@ -317,6 +320,7 @@
         "formez:c3c580db100809d2cbe5759b",
         "formez:cb73dd7c43c15f67ccf0b4bb",
         "formez:ccd92969a44d0444e09160a9",
+        "formez:cdc40cdf506219cc7fecdbe7",
         "formez:d289c96e7e5b7cce2837f108",
         "formez:d8122024053bb760e1e1e6c6",
         "formez:d9424f37c6f87996fe9d1644",
@@ -370,6 +374,6 @@
       ]
     }
   },
-  "last_update": "2026-12-03T16:09:37.325577+00:00",
+  "last_update": "2026-12-04T08:56:24.566055+00:00",
   "schema_version": 23
 }

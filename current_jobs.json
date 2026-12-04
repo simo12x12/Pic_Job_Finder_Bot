@@ -1,11 +1,47 @@
 {
-  "last_check": "03/12/2026 17:08",
+  "last_check": "04/12/2026 09:55",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": [
+        {
+          "title": "ELI - Bids & Proposals Specialist",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Bids---Proposals-Specialist_R0031541-1"
+        },
+        {
+          "title": "CYS - PROPOSAL ENGINEER - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540"
+        },
+        {
+          "title": "VEL - Bid & Proposal Specialist",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Caselle-Sud/VEL---Bid---Proposal-Specialist_R0035072"
+        },
+        {
+          "title": "Referente relazioni con le Istituzioni centrali",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Monte-Grappa/Referente-relazioni-con-le-Istituzioni-centrali_R0034443"
+        },
+        {
+          "title": "EDGEWING - GCAP - Processes & Governance Manager (UK - Reading)",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/GCAP---Processes---Governance-Manager--UK---Reading-_R0025101"
+        },
+        {
+          "title": "VEL - addetto/a Communication Management",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/VEL---addetto-a-Communication-Management_R0033261"
+        },
+        {
+          "title": "CYS - ACCOUNT MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081"
+        },
+        {
+          "title": "CYS - Proposal Engineer - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Genova---Fiumara/CYS---Proposal-Engineer---SEU_R0027244-1"
+        },
+        {
+          "title": "CYS - BID MANAGER - CIE",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430"
+        }
+      ]
     },
     "inpa": {
       "label": "inPA",
@@ -87,12 +123,7 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": [
-        {
-          "title": "Proc. 32 PC SPP 03 - Supporto tecnico Area SPP",
-          "url": "https://www.bmti.it/wp-content/uploads/2026/11/Proc.-32_PC_SPP_03.pdf"
-        }
-      ]
+      "items": []
     },
     "sace": {
       "label": "SACE",
@@ -220,8 +251,16 @@
       "status": "ok",
       "items": [
         {
-          "title": "0789/2026",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=9c5e9c8435e7452e95f48feecb95957c"
+          "title": "0782/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=e3e1ee4c3fa947f88f2bbba22f0322a3"
+        },
+        {
+          "title": "0788/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=7c30b068f9894eb988f93586bc0e4ef3"
+        },
+        {
+          "title": "0806/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=67488f5bdfad4b3cbb591e15f8fb3305"
         },
         {
           "title": "Privacy",
@@ -267,16 +306,7 @@
     "inapp": {
       "label": "INAPP",
       "status": "ok",
-      "items": [
-        {
-          "title": "WELFARE2026E3",
-          "url": "https://www.inapp.gov.it/amministrazione-trasparente/avviso-23-novembre-2026-welfare2026e3"
-        },
-        {
-          "title": "WELFARE2026E4",
-          "url": "https://www.inapp.gov.it/amministrazione-trasparente/amministrazione-trasparente/bandi-di-concorso/avvisi-incarico/avviso-23-novembre-2026-welfare2026e4"
-        }
-      ]
+      "items": []
     },
     "cdp": {
       "label": "CDP",
