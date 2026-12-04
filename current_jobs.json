@@ -1,52 +1,20 @@
 {
-  "last_check": "04/12/2026 09:55",
+  "last_check": "04/12/2026 18:31",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
-      "status": "ok",
-      "items": [
-        {
-          "title": "ELI - Bids & Proposals Specialist",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Bids---Proposals-Specialist_R0031541-1"
-        },
-        {
-          "title": "CYS - PROPOSAL ENGINEER - SEU",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540"
-        },
-        {
-          "title": "VEL - Bid & Proposal Specialist",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Caselle-Sud/VEL---Bid---Proposal-Specialist_R0035072"
-        },
-        {
-          "title": "Referente relazioni con le Istituzioni centrali",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Monte-Grappa/Referente-relazioni-con-le-Istituzioni-centrali_R0034443"
-        },
-        {
-          "title": "EDGEWING - GCAP - Processes & Governance Manager (UK - Reading)",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/GCAP---Processes---Governance-Manager--UK---Reading-_R0025101"
-        },
-        {
-          "title": "VEL - addetto/a Communication Management",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/VEL---addetto-a-Communication-Management_R0033261"
-        },
-        {
-          "title": "CYS - ACCOUNT MANAGER - MK&S",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081"
-        },
-        {
-          "title": "CYS - Proposal Engineer - SEU",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Genova---Fiumara/CYS---Proposal-Engineer---SEU_R0027244-1"
-        },
-        {
-          "title": "CYS - BID MANAGER - CIE",
-          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430"
-        }
-      ]
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "inpa": {
       "label": "inPA",
       "status": "ok",
       "items": [
+        {
+          "title": "Collaboratore per ufficio stampa e comunicazione delle attività istituzionali",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c1657c7c59e485fadbfa9bcf0663eaf"
+        },
         {
           "title": "Addetto all'Ufficio stampa e alla comunicazione",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6b8849606d8f485c970b89deb2c01a2e"
@@ -123,7 +91,12 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 32 PC SPP 03 - Supporto tecnico Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/11/Proc.-32_PC_SPP_03.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
@@ -312,6 +285,10 @@
       "label": "CDP",
       "status": "ok",
       "items": [
+        {
+          "title": "(CDP)_Public & Regulatory Affairs Senior Specialist - Rapporti con le Fondazioni",
+          "url": "https://www.opportunitadilavoro.cdp.it/job/Roma-%28CDP%29_Public-&-Regulatory-Affairs-Senior-Specialist-Rapporti-con-le-Fondazioni/1378276957"
+        },
         {
           "title": "(CDPE)_ Corporate Affairs Senior Professional",
           "url": "https://www.opportunitadilavoro.cdp.it/job/Roma-%28CDPE%29_-Corporate-Affairs-Senior-Professional/1378955957"
