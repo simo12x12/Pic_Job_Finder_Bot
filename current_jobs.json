@@ -1,5 +1,5 @@
 {
-  "last_check": "05/12/2026 17:18",
+  "last_check": "05/12/2026 23:43",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -35,9 +35,13 @@
     },
     "eutalia": {
       "label": "Eutalia",
-      "status": "error",
-      "items": [],
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "items": [
+        {
+          "title": "Avviso per la selezione di n. 1 professionista per il supporto a Sogei S.p.A. in materia di sanità digitale nell’ambito del PNRR [SOG109_03.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-n-1-professionista-per-il-supporto-a-sogei-s-p-a-in-materia-di-sanita-digitale-nellambito-del-pnrr-sog109_03-12-2026/"
+        }
+      ]
     },
     "consip": {
       "label": "Consip",
@@ -87,7 +91,12 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 32 PC SPP 03 - Supporto tecnico Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/11/Proc.-32_PC_SPP_03.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
@@ -132,8 +141,9 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "IncompleteRead(318546 bytes read)"
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
@@ -142,9 +152,17 @@
     },
     "brodolini": {
       "label": "Fondazione Giacomo Brodolini",
-      "status": "error",
-      "items": [],
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "items": [
+        {
+          "title": "Officer per Ufficio Gare e contratti",
+          "url": "https://www.fondazionebrodolini.it/vacancy/officer-ufficio-gare-contratti"
+        },
+        {
+          "title": "Open call for researchers and experts - Policy Evaluation & Human Capital",
+          "url": "https://www.fondazionebrodolini.it/en/vacancy/open-call-researchers-experts-policy-evaluation-human-capital"
+        }
+      ]
     },
     "fondazione_sud": {
       "label": "Fondazione con il Sud",
@@ -228,7 +246,12 @@
     "unioncamere": {
       "label": "Unioncamere",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "05/03/2026 (2026) AVVISO DI SELEZIONE PER CONFERIMENTO DI INCARICO DI COLLABORAZIONE PER ATTIVITA’ DI COORDINAMENTO CAMPAGNE INFORMATIVE E SENSIBILIZZAZIONE E MEDIA RELATION NELL’AMBITO DELLA PRASSI UNI SISTEMA DI GESTIONE PER LA CONCILIAZIONE VITA FAMILIARE-LAVORO",
+          "url": "https://www.unioncamere.gov.it/amministrazione-trasparente/bandi-di-concorso/2026-avviso-di-selezione-conferimento-di-incarico-di-collaborazione-attivita-di-coordinamento-campagne-informative-e-sensibilizzazione-e-media-relation-nellambito-della-prassi-uni-sistema-di-gestione-la"
+        }
+      ]
     },
     "agenas": {
       "label": "AGENAS",
