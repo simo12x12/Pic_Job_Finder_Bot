@@ -1,5 +1,5 @@
 {
-  "last_check": "05/12/2026 23:43",
+  "last_check": "06/12/2026 04:29",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -141,9 +141,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(318546 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
