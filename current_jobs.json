@@ -1,5 +1,5 @@
 {
-  "last_check": "06/12/2026 13:22",
+  "last_check": "06/12/2026 21:43",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -55,9 +55,8 @@
     },
     "agid": {
       "label": "AgID",
-      "status": "error",
-      "items": [],
-      "error": "The read operation timed out"
+      "status": "ok",
+      "items": []
     },
     "invitalia": {
       "label": "Invitalia",
@@ -92,12 +91,7 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": [
-        {
-          "title": "Proc. 32 PC SPP 03 - Supporto tecnico Area SPP",
-          "url": "https://www.bmti.it/wp-content/uploads/2026/11/Proc.-32_PC_SPP_03.pdf"
-        }
-      ]
+      "items": []
     },
     "sace": {
       "label": "SACE",
@@ -142,9 +136,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(319986 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
