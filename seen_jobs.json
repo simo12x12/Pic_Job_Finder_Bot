@@ -152,12 +152,14 @@
       "initialized": true,
       "seen": [
         "bmti:21920fbc6ac7a8a42222eb45",
+        "bmti:374b413e9e6c803ad3d912d3",
         "bmti:5a20e8099d83a6996b56d331",
         "bmti:86f96c90114ae1ad2223c7a0",
         "bmti:9f7ccd0aaf5ca91008fb8111",
         "bmti:ab04dcbc71fcc7191307e33d",
         "bmti:ba7c8446ed7dde2a6d5b11be",
-        "bmti:d809465de077bf1c0c31601f"
+        "bmti:d809465de077bf1c0c31601f",
+        "bmti:fc891dac4f29e56563815c40"
       ]
     },
     "sace": {
@@ -381,6 +383,6 @@
       ]
     }
   },
-  "last_update": "2026-12-08T00:36:09.707664+00:00",
+  "last_update": "2026-12-08T11:12:59.465909+00:00",
   "schema_version": 23
 }
