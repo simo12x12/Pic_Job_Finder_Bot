@@ -1,5 +1,5 @@
 {
-  "last_check": "08/12/2026 12:11",
+  "last_check": "08/12/2026 23:20",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -14,10 +14,6 @@
         {
           "title": "Collaboratore per ufficio stampa e comunicazione delle attività istituzionali",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c1657c7c59e485fadbfa9bcf0663eaf"
-        },
-        {
-          "title": "Addetto all'Ufficio stampa e alla comunicazione",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=6b8849606d8f485c970b89deb2c01a2e"
         },
         {
           "title": "FUNZIONARIO SPECIALISTA IN MEDIA, COMUNICAZIONE ISTITUZIONALE E SOCIAL WEB",
@@ -100,8 +96,9 @@
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
