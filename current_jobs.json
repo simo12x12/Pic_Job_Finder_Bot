@@ -1,16 +1,52 @@
 {
-  "last_check": "11/12/2026 04:00",
+  "last_check": "11/12/2026 20:10",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": [
+        {
+          "title": "CYS - PROPOSAL ENGINEER - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540"
+        },
+        {
+          "title": "VEL - Bid & Proposal Specialist",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Caselle-Sud/VEL---Bid---Proposal-Specialist_R0035072"
+        },
+        {
+          "title": "Referente relazioni con le Istituzioni centrali",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Monte-Grappa/Referente-relazioni-con-le-Istituzioni-centrali_R0034443"
+        },
+        {
+          "title": "EDGEWING - GCAP - Processes & Governance Manager (UK - Reading)",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/GCAP---Processes---Governance-Manager--UK---Reading-_R0025101"
+        },
+        {
+          "title": "VEL - addetto/a Communication Management",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/VEL---addetto-a-Communication-Management_R0033261"
+        },
+        {
+          "title": "CYS - ACCOUNT MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081"
+        },
+        {
+          "title": "CYS - Proposal Engineer - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Genova---Fiumara/CYS---Proposal-Engineer---SEU_R0027244-1"
+        },
+        {
+          "title": "CYS - BID MANAGER - CIE",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430"
+        }
+      ]
     },
     "inpa": {
       "label": "inPA",
       "status": "ok",
       "items": [
+        {
+          "title": "Specialista della Comunicazione Istituzionale",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d4bb3de7c1f14ee0a67f930f7aba5047"
+        },
         {
           "title": "Collaboratore per ufficio stampa e comunicazione delle attività istituzionali",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=1c1657c7c59e485fadbfa9bcf0663eaf"
@@ -78,7 +114,60 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 33_PC_SPP_04_Supporto operativo Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-33_PC_SPP_04.pdf"
+        },
+        {
+          "title": "Proc. 34_PC_SPP_05_Supporto operativo Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-34_PC_SPP_05.pdf"
+        },
+        {
+          "title": "Proc. 35_PC_AG_03",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-35_PC_AG_03.pdf"
+        },
+        {
+          "title": "Proc. 36_PC_SPS_23",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-36_PC_SPS_23.pdf"
+        },
+        {
+          "title": "Proc. 37_PC_SPS_24",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-37_PC_SPS_24.pdf"
+        },
+        {
+          "title": "Proc. 38_PC_SPP_06",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-38_PC_SPP_06.pdf"
+        },
+        {
+          "title": "Proc. 39_PC_SPS_25",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-39_PC_SPS_25.pdf"
+        },
+        {
+          "title": "Proc. 40_PC_RI_02",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-40_PC_RI_02.pdf"
+        },
+        {
+          "title": "Proc. 41_PC_SPP_07",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-41_PC_SPP_07.pdf"
+        },
+        {
+          "title": "Proc. 42_PC_SPP_08",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-42_PC_SPP_08.pdf"
+        },
+        {
+          "title": "Proc. 43_PC_SPP_09",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-43_PC_SPP_09.pdf"
+        },
+        {
+          "title": "Proc. 44_PC_SPP_10",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-44_PC_SPP_10.pdf"
+        },
+        {
+          "title": "Proc. 45_PC_SPP_11",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-45_PC_SPP_11.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
@@ -114,7 +203,16 @@
     "anci": {
       "label": "ANCI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "AVVISO PUBBLICO PER LA COSTITUZIONE DI LONG LIST DI ESPERTI FORMATORI/DOCENTI - Progetto POSSO – Potenziamento Servizi Sociali – Nuovi modelli organizzativi e di governance per gli ATS”, finanziato nell’ambito del Programma Nazionale Inclusione e lotta alla povertà 2021-2027 – Priorità 1 “Sostegno all’inclusione sociale e lotta alla povertà” – (FSE+) – CUP B59I25003480006 – (Cod. Prog. 834)",
+          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/251/avviso-pubblico-per-la-costituzione-di-long-list-di-esperti-formatori-docenti-progetto-posso-potenziamento-servizi-sociali-nuovi-modelli-organizzativi-e-di-governance-per-gli-ats-finanziato-nell-ambito-del-programma-nazionale-inclusione-e-lotta-alla-poverta-2021-2027-priorita-1-sostegno-all-inclusione-sociale-e-lotta-alla-poverta-fse-cup-b59i25003480006-cod-prog-834.html"
+        },
+        {
+          "title": "AVVISO PUBBLICO PER LA COSTITUZIONE DI LONG LIST DI ESPERTI FORMATORI/DOCENTI",
+          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/223/avviso-pubblico-per-la-costituzione-di-long-list-di-esperti-formatori-docenti.html"
+        }
+      ]
     },
     "ifel": {
       "label": "IFEL",
@@ -235,7 +333,12 @@
     "unioncamere": {
       "label": "Unioncamere",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "05/03/2026 (2026) AVVISO DI SELEZIONE PER CONFERIMENTO DI INCARICO DI COLLABORAZIONE PER ATTIVITA’ DI COORDINAMENTO CAMPAGNE INFORMATIVE E SENSIBILIZZAZIONE E MEDIA RELATION NELL’AMBITO DELLA PRASSI UNI SISTEMA DI GESTIONE PER LA CONCILIAZIONE VITA FAMILIARE-LAVORO",
+          "url": "https://www.unioncamere.gov.it/amministrazione-trasparente/bandi-di-concorso/2026-avviso-di-selezione-conferimento-di-incarico-di-collaborazione-attivita-di-coordinamento-campagne-informative-e-sensibilizzazione-e-media-relation-nellambito-della-prassi-uni-sistema-di-gestione-la"
+        }
+      ]
     },
     "agenas": {
       "label": "AGENAS",
