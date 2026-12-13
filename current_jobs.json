@@ -1,11 +1,11 @@
 {
-  "last_check": "12/12/2026 11:05",
+  "last_check": "13/12/2026 02:57",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
       "status": "error",
       "items": [],
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "inpa": {
       "label": "inPA",
@@ -36,8 +36,9 @@
     },
     "consip": {
       "label": "Consip",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "The read operation timed out"
     },
     "sogei": {
       "label": "Sogei",
@@ -139,8 +140,9 @@
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
