@@ -1,5 +1,5 @@
 {
-  "last_check": "15/12/2026 17:54",
+  "last_check": "16/12/2026 08:49",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -82,7 +82,60 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 33_PC_SPP_04_Supporto operativo Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-33_PC_SPP_04.pdf"
+        },
+        {
+          "title": "Proc. 34_PC_SPP_05_Supporto operativo Area SPP",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-34_PC_SPP_05.pdf"
+        },
+        {
+          "title": "Proc. 35_PC_AG_03",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-35_PC_AG_03.pdf"
+        },
+        {
+          "title": "Proc. 36_PC_SPS_23",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-36_PC_SPS_23.pdf"
+        },
+        {
+          "title": "Proc. 37_PC_SPS_24",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-37_PC_SPS_24.pdf"
+        },
+        {
+          "title": "Proc. 38_PC_SPP_06",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-38_PC_SPP_06.pdf"
+        },
+        {
+          "title": "Proc. 39_PC_SPS_25",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-39_PC_SPS_25.pdf"
+        },
+        {
+          "title": "Proc. 40_PC_RI_02",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-40_PC_RI_02.pdf"
+        },
+        {
+          "title": "Proc. 41_PC_SPP_07",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-41_PC_SPP_07.pdf"
+        },
+        {
+          "title": "Proc. 42_PC_SPP_08",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-42_PC_SPP_08.pdf"
+        },
+        {
+          "title": "Proc. 43_PC_SPP_09",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-43_PC_SPP_09.pdf"
+        },
+        {
+          "title": "Proc. 44_PC_SPP_10",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-44_PC_SPP_10.pdf"
+        },
+        {
+          "title": "Proc. 45_PC_SPP_11",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-45_PC_SPP_11.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
@@ -118,20 +171,7 @@
     "anci": {
       "label": "ANCI",
       "status": "ok",
-      "items": [
-        {
-          "title": "Avviso pubblico per la costituzione di Long Listi di Esperti, Formatori/Docenti per lo svolgimento di attività di interesse comune in attuazione dell’azione 1 del Piano di utilizzo dei finanziamenti del Ministero della Giustizia “Una giustizia più inclusiva – inclusione socio-lavorativa delle persone sottoposte a misura penale anche tramite riqualificazione delle aree trattamentali” al fine di dare attuazione al Progetto “Verso una giustizia riparativa efficace, accessibile e inclusiva” Cofinanziato dal FSE+ entro il PN Inclusione e lotta alla povertà 21-27. Piano del Ministero della Giustizia “Una Giustizia più Inclusiva - Inclusione socio lavorativa dei soggetti in esecuzione penale anche tramite la riqualificazione delle aree trattamentali” - Priorità 1 Sostegno all’inclusione sociale e lotta alla povertà – Obiettivo specifico H [ESO4.8] Incentivare l’inclusione attiva per promuovere le pari opportunità, la non discriminazione e la partecipazione attiva e migliorare l’occupabilità, in particolare dei gruppi svantaggiati. Azione 1. Azioni di sistema per lo sviluppo di modelli di inclusione delle persone sottoposte a misura penale, CLP: PRGGiustizia_Riparativa-1570-Ministero Giustizia DGCOE-Azione 1 – ANCI - cod. prog. Anci 835 - CUP J89I25001350006",
-          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/256/avviso-pubblico-per-la-costituzione-di-long-listi-di-esperti-formatori-docenti-per-lo-svolgimento-di-attivita-di-interesse-comune-in-attuazione-dell-azione-1-del-piano-di-utilizzo-dei-finanziamenti-del-ministero-della-giustizia-una-giustizia-piu-inclusiva-inclusione-socio-lavorativa-delle-persone-sottoposte-a-misura-penale-anche-tramite-riqualificazione-delle-aree-trattamentali-al-fine-di-dare-attuazione-al-progetto-verso-una-giustizia-riparativa-efficace-accessibile-e-inclusiva-cofinanziato-dal-fse-entro-il-pn-inclusione-e-lotta-alla-poverta-21-27-piano-del-ministero-della-giustizia-una-giustizia-piu-inclusiva-inclusione-socio-lavorativa-dei-soggetti-in-esecuzione-penale-anche-tramite-la-riqualificazione-delle-aree-trattamentali-priorita-1-sostegno-all-inclusione-sociale-e-lotta-alla-poverta-obiettivo-specifico-h-eso4-8-incentivare-l-inclusione-attiva-per-promuovere-le-pari-opportunita-la-non-discriminazione-e-la-partecipazione-attiva-e-migliorare-l-occupabilita-in-particolare-dei-gruppi-svantaggiati-azione-1-azioni-di-sistema-per-lo-sviluppo-di-modelli-di-inclusione-delle-persone-sottoposte-a-misura-penale-clp-prggiustizia-riparativa-1570-ministero-giustizia-dgcoe-azione-1-anci-cod-prog-anci-835-cup-j89i25001350006.html"
-        },
-        {
-          "title": "AVVISO PUBBLICO PER LA COSTITUZIONE DI LONG LIST DI ESPERTI FORMATORI/DOCENTI - Progetto POSSO – Potenziamento Servizi Sociali – Nuovi modelli organizzativi e di governance per gli ATS”, finanziato nell’ambito del Programma Nazionale Inclusione e lotta alla povertà 2021-2027 – Priorità 1 “Sostegno all’inclusione sociale e lotta alla povertà” – (FSE+) – CUP B59I25003480006 – (Cod. Prog. 834)",
-          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/251/avviso-pubblico-per-la-costituzione-di-long-list-di-esperti-formatori-docenti-progetto-posso-potenziamento-servizi-sociali-nuovi-modelli-organizzativi-e-di-governance-per-gli-ats-finanziato-nell-ambito-del-programma-nazionale-inclusione-e-lotta-alla-poverta-2021-2027-priorita-1-sostegno-all-inclusione-sociale-e-lotta-alla-poverta-fse-cup-b59i25003480006-cod-prog-834.html"
-        },
-        {
-          "title": "AVVISO PUBBLICO PER LA COSTITUZIONE DI LONG LIST DI ESPERTI FORMATORI/DOCENTI",
-          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/223/avviso-pubblico-per-la-costituzione-di-long-list-di-esperti-formatori-docenti.html"
-        }
-      ]
+      "items": []
     },
     "ifel": {
       "label": "IFEL",
@@ -140,8 +180,9 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "IncompleteRead(320994 bytes read)"
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
@@ -272,7 +313,12 @@
     "unioncamere": {
       "label": "Unioncamere",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "05/03/2026 (2026) AVVISO DI SELEZIONE PER CONFERIMENTO DI INCARICO DI COLLABORAZIONE PER ATTIVITA’ DI COORDINAMENTO CAMPAGNE INFORMATIVE E SENSIBILIZZAZIONE E MEDIA RELATION NELL’AMBITO DELLA PRASSI UNI SISTEMA DI GESTIONE PER LA CONCILIAZIONE VITA FAMILIARE-LAVORO",
+          "url": "https://www.unioncamere.gov.it/amministrazione-trasparente/bandi-di-concorso/2026-avviso-di-selezione-conferimento-di-incarico-di-collaborazione-attivita-di-coordinamento-campagne-informative-e-sensibilizzazione-e-media-relation-nellambito-della-prassi-uni-sistema-di-gestione-la"
+        }
+      ]
     },
     "agenas": {
       "label": "AGENAS",
@@ -296,21 +342,9 @@
     },
     "cdp": {
       "label": "CDP",
-      "status": "ok",
-      "items": [
-        {
-          "title": "(Simest)_Senior Specialist Pubblicità, Eventi e Ingaggio",
-          "url": "https://www.opportunitadilavoro.cdp.it/job/Roma-%28Simest%29_Senior-Specialist-Pubblicit%C3%A0%2C-Eventi-e-Ingaggio/1379840757"
-        },
-        {
-          "title": "(CDP)_Public & Regulatory Affairs Senior Specialist - Rapporti con le Fondazioni",
-          "url": "https://www.opportunitadilavoro.cdp.it/job/Roma-%28CDP%29_Public-&-Regulatory-Affairs-Senior-Specialist-Rapporti-con-le-Fondazioni/1378276957"
-        },
-        {
-          "title": "(CDPE)_ Corporate Affairs Senior Professional",
-          "url": "https://www.opportunitadilavoro.cdp.it/job/Roma-%28CDPE%29_-Corporate-Affairs-Senior-Professional/1378955957"
-        }
-      ]
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 503: Service Unavailable"
     }
   }
 }
