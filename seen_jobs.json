@@ -22,7 +22,10 @@
         "/job/IT---Varese---Cascina-Costa/ELI---Bids---Proposals-Specialist_R0031541-1",
         "/job/IT---Varese---Cascina-Costa/ELI---Pricing-Specialist_R0032358-1",
         "/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer-Specialist_R0030623-1",
+        "/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035712-1",
+        "/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035714-1",
         "/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineering-Specialist_R0034131-1",
+        "/job/IT---Varese---Cascina-Costa/ELI-Marketing-Analytics_R0035955",
         "/job/IT---Varese---Cascina-Costa/ELI-Stage-Product-Visual-identity_R0032686",
         "/job/IT---Vergiate/ELI---Product-and-services-marketing-IC_R0030685"
       ],
@@ -35,6 +38,7 @@
         "0c0b3241852144c9bdd93a5aa92bd72c",
         "11b73d9d7a2d4b89b47f168610f630b9",
         "1c1657c7c59e485fadbfa9bcf0663eaf",
+        "352b2bdbf18c4ec4ab20e47c94bd153f",
         "39013c59a1e4435f9f9341734c795343",
         "3a7d23a9fe0642e9a91c3828b5e46925",
         "4de2cc61453b4f168da349c14042b504",
@@ -409,6 +413,6 @@
       ]
     }
   },
-  "last_update": "2026-12-16T07:51:03.993394+00:00",
+  "last_update": "2026-12-16T18:27:05.101435+00:00",
   "schema_version": 23
 }
