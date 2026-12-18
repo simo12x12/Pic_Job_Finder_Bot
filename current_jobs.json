@@ -1,5 +1,5 @@
 {
-  "last_check": "17/12/2026 23:13",
+  "last_check": "18/12/2026 02:29",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -82,12 +82,62 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 35_PC_AG_03",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-35_PC_AG_03.pdf"
+        },
+        {
+          "title": "Proc. 36_PC_SPS_23",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-36_PC_SPS_23.pdf"
+        },
+        {
+          "title": "Proc. 37_PC_SPS_24",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-37_PC_SPS_24.pdf"
+        },
+        {
+          "title": "Proc. 38_PC_SPP_06",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-38_PC_SPP_06.pdf"
+        },
+        {
+          "title": "Proc. 39_PC_SPS_25",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-39_PC_SPS_25.pdf"
+        },
+        {
+          "title": "Proc. 40_PC_RI_02",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-40_PC_RI_02.pdf"
+        },
+        {
+          "title": "Proc. 41_PC_SPP_07",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-41_PC_SPP_07.pdf"
+        },
+        {
+          "title": "Proc. 42_PC_SPP_08",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-42_PC_SPP_08.pdf"
+        },
+        {
+          "title": "Proc. 43_PC_SPP_09",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-43_PC_SPP_09.pdf"
+        },
+        {
+          "title": "Proc. 44_PC_SPP_10",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-44_PC_SPP_10.pdf"
+        },
+        {
+          "title": "Proc. 45_PC_SPP_11",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-45_PC_SPP_11.pdf"
+        },
+        {
+          "title": "Proc.-46_PC_RI_03",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-46_PC_RI_03.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
@@ -126,8 +176,9 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "IncompleteRead(321178 bytes read)"
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
@@ -238,6 +289,18 @@
         {
           "title": "0716/2026",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=3eb1239dea5f4f63953b12f91fd2b80c"
+        },
+        {
+          "title": "0813/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=9ea5ce283da947e18db7cfd1069761fa"
+        },
+        {
+          "title": "0812/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=3b402a239de54f5395187034df331b9c"
+        },
+        {
+          "title": "0811/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=88aefdfb18e54630b84d95ec0c2cfc59"
         },
         {
           "title": "Privacy",
