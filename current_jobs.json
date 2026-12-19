@@ -1,5 +1,5 @@
 {
-  "last_check": "19/12/2026 07:10",
+  "last_check": "19/12/2026 12:54",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -46,8 +46,9 @@
     },
     "agid": {
       "label": "AgID",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "invitalia": {
       "label": "Invitalia",
@@ -91,8 +92,9 @@
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
