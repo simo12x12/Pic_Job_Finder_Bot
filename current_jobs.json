@@ -1,11 +1,47 @@
 {
-  "last_check": "19/12/2026 23:33",
+  "last_check": "20/12/2026 02:21",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": [
+        {
+          "title": "ELI-Marketing Analytics",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI-Marketing-Analytics_R0035955"
+        },
+        {
+          "title": "ELI - Sales Engineer",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035714-1"
+        },
+        {
+          "title": "ELI - Sales Engineer",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035712-1"
+        },
+        {
+          "title": "CYS - PROPOSAL ENGINEER - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540"
+        },
+        {
+          "title": "EDGEWING - GCAP - Processes & Governance Manager (UK - Reading)",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/GCAP---Processes---Governance-Manager--UK---Reading-_R0025101"
+        },
+        {
+          "title": "VEL - addetto/a Communication Management",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/VEL---addetto-a-Communication-Management_R0033261"
+        },
+        {
+          "title": "CYS - ACCOUNT MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081"
+        },
+        {
+          "title": "CYS - Proposal Engineer - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Genova---Fiumara/CYS---Proposal-Engineer---SEU_R0027244-1"
+        },
+        {
+          "title": "CYS - BID MANAGER - CIE",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430"
+        }
+      ]
     },
     "inpa": {
       "label": "inPA",
@@ -91,9 +127,8 @@
     },
     "sace": {
       "label": "SACE",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": []
     },
     "gse": {
       "label": "GSE",
@@ -134,7 +169,7 @@
       "label": "SNA",
       "status": "error",
       "items": [],
-      "error": "IncompleteRead(318930 bytes read)"
+      "error": "IncompleteRead(321338 bytes read)"
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
