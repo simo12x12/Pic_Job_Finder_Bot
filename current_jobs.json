@@ -1,5 +1,5 @@
 {
-  "last_check": "21/12/2026 03:43",
+  "last_check": "21/12/2026 10:41",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -123,7 +123,20 @@
     "anci": {
       "label": "ANCI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Avviso pubblico per la costituzione di Long Listi di Esperti, Formatori/Docenti per lo svolgimento di attività di interesse comune in attuazione dell’azione 1 del Piano di utilizzo dei finanziamenti del Ministero della Giustizia “Una giustizia più inclusiva – inclusione socio-lavorativa delle persone sottoposte a misura penale anche tramite riqualificazione delle aree trattamentali” al fine di dare attuazione al Progetto “Verso una giustizia riparativa efficace, accessibile e inclusiva” Cofinanziato dal FSE+ entro il PN Inclusione e lotta alla povertà 21-27. Piano del Ministero della Giustizia “Una Giustizia più Inclusiva - Inclusione socio lavorativa dei soggetti in esecuzione penale anche tramite la riqualificazione delle aree trattamentali” - Priorità 1 Sostegno all’inclusione sociale e lotta alla povertà – Obiettivo specifico H [ESO4.8] Incentivare l’inclusione attiva per promuovere le pari opportunità, la non discriminazione e la partecipazione attiva e migliorare l’occupabilità, in particolare dei gruppi svantaggiati. Azione 1. Azioni di sistema per lo sviluppo di modelli di inclusione delle persone sottoposte a misura penale, CLP: PRGGiustizia_Riparativa-1570-Ministero Giustizia DGCOE-Azione 1 – ANCI - cod. prog. Anci 835 - CUP J89I25001350006",
+          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/256/avviso-pubblico-per-la-costituzione-di-long-listi-di-esperti-formatori-docenti-per-lo-svolgimento-di-attivita-di-interesse-comune-in-attuazione-dell-azione-1-del-piano-di-utilizzo-dei-finanziamenti-del-ministero-della-giustizia-una-giustizia-piu-inclusiva-inclusione-socio-lavorativa-delle-persone-sottoposte-a-misura-penale-anche-tramite-riqualificazione-delle-aree-trattamentali-al-fine-di-dare-attuazione-al-progetto-verso-una-giustizia-riparativa-efficace-accessibile-e-inclusiva-cofinanziato-dal-fse-entro-il-pn-inclusione-e-lotta-alla-poverta-21-27-piano-del-ministero-della-giustizia-una-giustizia-piu-inclusiva-inclusione-socio-lavorativa-dei-soggetti-in-esecuzione-penale-anche-tramite-la-riqualificazione-delle-aree-trattamentali-priorita-1-sostegno-all-inclusione-sociale-e-lotta-alla-poverta-obiettivo-specifico-h-eso4-8-incentivare-l-inclusione-attiva-per-promuovere-le-pari-opportunita-la-non-discriminazione-e-la-partecipazione-attiva-e-migliorare-l-occupabilita-in-particolare-dei-gruppi-svantaggiati-azione-1-azioni-di-sistema-per-lo-sviluppo-di-modelli-di-inclusione-delle-persone-sottoposte-a-misura-penale-clp-prggiustizia-riparativa-1570-ministero-giustizia-dgcoe-azione-1-anci-cod-prog-anci-835-cup-j89i25001350006.html"
+        },
+        {
+          "title": "AVVISO PUBBLICO PER LA COSTITUZIONE DI LONG LIST DI ESPERTI FORMATORI/DOCENTI - Progetto POSSO – Potenziamento Servizi Sociali – Nuovi modelli organizzativi e di governance per gli ATS”, finanziato nell’ambito del Programma Nazionale Inclusione e lotta alla povertà 2021-2027 – Priorità 1 “Sostegno all’inclusione sociale e lotta alla povertà” – (FSE+) – CUP B59I25003480006 – (Cod. Prog. 834)",
+          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/251/avviso-pubblico-per-la-costituzione-di-long-list-di-esperti-formatori-docenti-progetto-posso-potenziamento-servizi-sociali-nuovi-modelli-organizzativi-e-di-governance-per-gli-ats-finanziato-nell-ambito-del-programma-nazionale-inclusione-e-lotta-alla-poverta-2021-2027-priorita-1-sostegno-all-inclusione-sociale-e-lotta-alla-poverta-fse-cup-b59i25003480006-cod-prog-834.html"
+        },
+        {
+          "title": "AVVISO PUBBLICO PER LA COSTITUZIONE DI LONG LIST DI ESPERTI FORMATORI/DOCENTI",
+          "url": "https://anci.portaletrasparenza.net/dettagli/concorsi/223/avviso-pubblico-per-la-costituzione-di-long-list-di-esperti-formatori-docenti.html"
+        }
+      ]
     },
     "ifel": {
       "label": "IFEL",
@@ -132,9 +145,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(322947 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
