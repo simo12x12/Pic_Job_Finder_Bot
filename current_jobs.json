@@ -1,5 +1,5 @@
 {
-  "last_check": "21/12/2026 00:48",
+  "last_check": "21/12/2026 03:43",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -91,8 +91,9 @@
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
@@ -133,7 +134,7 @@
       "label": "SNA",
       "status": "error",
       "items": [],
-      "error": "IncompleteRead(321755 bytes read)"
+      "error": "IncompleteRead(322947 bytes read)"
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
