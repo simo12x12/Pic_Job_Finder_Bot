@@ -1,10 +1,14 @@
 {
-  "last_check": "22/12/2026 08:55",
+  "last_check": "22/12/2026 16:23",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
       "status": "ok",
       "items": [
+        {
+          "title": "Sales Manager",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---La-Spezia---Valdilocchi/Sales-Manager_R0036174"
+        },
         {
           "title": "CYS - Proposal Engineer - POF",
           "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Firenze---Campi-Bisenzio/CYS---Proposal-Engineer---POF_R0036411"
@@ -122,18 +126,12 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": [
-        {
-          "title": "Proc.-46_PC_RI_03",
-          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-46_PC_RI_03.pdf"
-        }
-      ]
+      "items": []
     },
     "sace": {
       "label": "SACE",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": []
     },
     "gse": {
       "label": "GSE",
@@ -172,9 +170,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(319866 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
@@ -301,9 +298,8 @@
     },
     "inapp": {
       "label": "INAPP",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 522: <none>"
+      "status": "ok",
+      "items": []
     },
     "cdp": {
       "label": "CDP",
