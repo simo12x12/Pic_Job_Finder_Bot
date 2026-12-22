@@ -1,5 +1,5 @@
 {
-  "last_check": "22/12/2026 02:40",
+  "last_check": "22/12/2026 08:55",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -122,12 +122,18 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc.-46_PC_RI_03",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-46_PC_RI_03.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
@@ -141,9 +147,8 @@
     },
     "acea": {
       "label": "Acea",
-      "status": "error",
-      "items": [],
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "items": []
     },
     "italo": {
       "label": "Italo",
@@ -169,7 +174,7 @@
       "label": "SNA",
       "status": "error",
       "items": [],
-      "error": "<urlopen error timed out>"
+      "error": "IncompleteRead(319866 bytes read)"
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
@@ -239,14 +244,30 @@
     },
     "formez": {
       "label": "Formez PA",
-      "status": "unavailable",
-      "items": []
+      "status": "ok",
+      "items": [
+        {
+          "title": "0813/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=9ea5ce283da947e18db7cfd1069761fa"
+        },
+        {
+          "title": "0812/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=3b402a239de54f5395187034df331b9c"
+        },
+        {
+          "title": "0811/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=88aefdfb18e54630b84d95ec0c2cfc59"
+        },
+        {
+          "title": "Privacy",
+          "url": "https://www.formez.it/privacypolicy"
+        }
+      ]
     },
     "sviluppo_lavoro": {
       "label": "Sviluppo Lavoro Italia",
-      "status": "error",
-      "items": [],
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "items": []
     },
     "capcoe": {
       "label": "PN Capacita per la Coesione",
@@ -256,7 +277,12 @@
     "unioncamere": {
       "label": "Unioncamere",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "05/03/2026 (2026) AVVISO DI SELEZIONE PER CONFERIMENTO DI INCARICO DI COLLABORAZIONE PER ATTIVITA’ DI COORDINAMENTO CAMPAGNE INFORMATIVE E SENSIBILIZZAZIONE E MEDIA RELATION NELL’AMBITO DELLA PRASSI UNI SISTEMA DI GESTIONE PER LA CONCILIAZIONE VITA FAMILIARE-LAVORO",
+          "url": "https://www.unioncamere.gov.it/amministrazione-trasparente/bandi-di-concorso/2026-avviso-di-selezione-conferimento-di-incarico-di-collaborazione-attivita-di-coordinamento-campagne-informative-e-sensibilizzazione-e-media-relation-nellambito-della-prassi-uni-sistema-di-gestione-la"
+        }
+      ]
     },
     "agenas": {
       "label": "AGENAS",
@@ -265,14 +291,19 @@
     },
     "ice": {
       "label": "Agenzia ICE",
-      "status": "error",
-      "items": [],
-      "error": "<urlopen error timed out>"
+      "status": "ok",
+      "items": [
+        {
+          "title": "Avviso di selezione per la raccolta di manifestazioni di interesse al conferimento di n. 1 incarico dirigenziale di livello generale per la Direzione Centrale \"Servizi alle Imprese, Marketing e Innovazione\"",
+          "url": "https://www.ice.it/it/sites/default/files/inline-files/AVVISO%20PER%20DC%20SERVIZI.pdf"
+        }
+      ]
     },
     "inapp": {
       "label": "INAPP",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 522: <none>"
     },
     "cdp": {
       "label": "CDP",
