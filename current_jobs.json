@@ -1,5 +1,5 @@
 {
-  "last_check": "23/12/2026 07:37",
+  "last_check": "23/12/2026 15:15",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -11,10 +11,6 @@
       "label": "inPA",
       "status": "ok",
       "items": [
-        {
-          "title": "Specialista della Comunicazione Istituzionale",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=d4bb3de7c1f14ee0a67f930f7aba5047"
-        },
         {
           "title": "“DIRIGENTE AMMINISTRATIVO\" SETTORE RELAZIONI ISTITUZIONALI, CULTURA, TURISMO, CINEMA, GESTIONE AMMINISTRATIVA DELL’AVVOCATURA COMUNALE",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=352b2bdbf18c4ec4ab20e47c94bd153f"
@@ -136,9 +132,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(315946 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
@@ -208,25 +203,8 @@
     },
     "formez": {
       "label": "Formez PA",
-      "status": "ok",
-      "items": [
-        {
-          "title": "0813/2026",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=9ea5ce283da947e18db7cfd1069761fa"
-        },
-        {
-          "title": "0812/2026",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=3b402a239de54f5395187034df331b9c"
-        },
-        {
-          "title": "0811/2026",
-          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=88aefdfb18e54630b84d95ec0c2cfc59"
-        },
-        {
-          "title": "Privacy",
-          "url": "https://www.formez.it/privacypolicy"
-        }
-      ]
+      "status": "unavailable",
+      "items": []
     },
     "sviluppo_lavoro": {
       "label": "Sviluppo Lavoro Italia",
