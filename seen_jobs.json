@@ -61,7 +61,8 @@
         "d4bb3de7c1f14ee0a67f930f7aba5047",
         "d765fc87bf234722a4b3e20a6ff384fa",
         "e8fdb2e482a1447fa917334ad959cb26",
-        "fc037f71fc784036b523ffa936371231"
+        "fc037f71fc784036b523ffa936371231",
+        "feacf7f45bc642199a6d10805b5885d5"
       ]
     },
     "eutalia": {
@@ -76,7 +77,9 @@
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-4-professionisti-per-il-supporto-al-ministero-delleconomia-e-delle-finanze-dipartimento-delleconomia-de-per-la-realizzazione-di-unatti",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-42-professionisti-per-il-supporto-al-ministero-della-giustizia-dgcoe-attivita-di-supporto-tecnico-operativo-operazione-piano-strategico-nazionale-e-nuo",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-5-professionisti-per-il-supporto-al-dipartimento-per-le-politiche-di-coesione-pcm-progetto-opencoesione-3-0-e-coesioneitalia-2021-2027-act301-_16-10-2026",
-        "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-n-1-professionista-per-il-supporto-a-sogei-s-p-a-in-materia-di-sanita-digitale-nellambito-del-pnrr-sog109_03-12-2026"
+        "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-esperti-territoriali-per-lo-svolgimento-di-attivita-di-supporto-al-progetto-centro-servizi-territoriali-cst-dpce07_cst_ter_23-12-2026",
+        "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-n-1-professionista-per-il-supporto-a-sogei-s-p-a-in-materia-di-sanita-digitale-nellambito-del-pnrr-sog109_03-12-2026",
+        "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-professionisti-a-supporto-della-struttura-di-eutalia-s-p-a-cdc70_est_23-12-2026"
       ],
       "initialized": true
     },
@@ -423,6 +426,6 @@
       ]
     }
   },
-  "last_update": "2026-12-23T19:59:03.068473+00:00",
+  "last_update": "2026-12-23T23:57:00.874212+00:00",
   "schema_version": 23
 }

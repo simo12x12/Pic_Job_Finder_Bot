@@ -1,5 +1,5 @@
 {
-  "last_check": "23/12/2026 20:58",
+  "last_check": "24/12/2026 00:55",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -11,6 +11,10 @@
       "label": "inPA",
       "status": "ok",
       "items": [
+        {
+          "title": "1 risorsa con funzioni dirigenziali in ambito Relazioni Istituzionali (Codice TI_ DIR RELAZIONI ISTITUZIONALI)",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=feacf7f45bc642199a6d10805b5885d5"
+        },
         {
           "title": "“DIRIGENTE AMMINISTRATIVO\" SETTORE RELAZIONI ISTITUZIONALI, CULTURA, TURISMO, CINEMA, GESTIONE AMMINISTRATIVA DELL’AVVOCATURA COMUNALE",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=352b2bdbf18c4ec4ab20e47c94bd153f"
@@ -26,11 +30,19 @@
       "status": "ok",
       "items": [
         {
+          "title": "Avviso per la selezione di esperti territoriali per lo svolgimento di attività di supporto al progetto “Centro Servizi Territoriali – CST” [DPCE07_CST_TER_23.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-esperti-territoriali-per-lo-svolgimento-di-attivita-di-supporto-al-progetto-centro-servizi-territoriali-cst-dpce07_cst_ter_23-12-2026/"
+        },
+        {
+          "title": "Avviso per la selezione di professionisti a supporto della struttura di Eutalia S.p.A. [CDC70_EST_23.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-professionisti-a-supporto-della-struttura-di-eutalia-s-p-a-cdc70_est_23-12-2026/"
+        },
+        {
           "title": "Avviso di selezione per il reclutamento di personale dipendente a tempo determinato e indeterminato [CDC70_INT_22.12.2026]",
           "url": "https://www.eutalia.eu/avvisi/avviso-di-selezione-per-il-reclutamento-di-personale-dipendente-a-tempo-determinato-e-indeterminato-cdc70_int_22-12-2026/"
         },
         {
-          "title": "Avviso per la selezione di 42 professionisti per il supporto al Ministero della Giustizia – -DGCOE – attività di supporto tecnico operativo operazione “Piano Strategico Nazionale e nuovi modelli d’inclusione sociale” [DGCOE_22.12.2026]",
+          "title": "ERRATA CORRIGE – Avviso per la selezione di 42 professionisti per il supporto al Ministero della Giustizia – DGCOE – attività di supporto tecnico operativo operazione “Piano Strategico Nazionale e nuovi modelli d’inclusione sociale” [DGCOE_22.12.2026]",
           "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-42-professionisti-per-il-supporto-al-ministero-della-giustizia-dgcoe-attivita-di-supporto-tecnico-operativo-operazione-piano-strategico-nazionale-e-nuo/"
         },
         {
@@ -266,12 +278,7 @@
     "cdp": {
       "label": "CDP",
       "status": "ok",
-      "items": [
-        {
-          "title": "(Simest)_Senior Specialist Pubblicità, Eventi e Ingaggio",
-          "url": "https://www.opportunitadilavoro.cdp.it/job/Roma-%28Simest%29_Senior-Specialist-Pubblicit%C3%A0%2C-Eventi-e-Ingaggio/1379840757"
-        }
-      ]
+      "items": []
     }
   }
 }
