@@ -1,5 +1,5 @@
 {
-  "last_check": "22/12/2026 21:53",
+  "last_check": "23/12/2026 01:49",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -28,7 +28,20 @@
     "eutalia": {
       "label": "Eutalia",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Avviso di selezione per il reclutamento di personale dipendente a tempo determinato e indeterminato [CDC70_INT_22.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-di-selezione-per-il-reclutamento-di-personale-dipendente-a-tempo-determinato-e-indeterminato-cdc70_int_22-12-2026/"
+        },
+        {
+          "title": "Avviso per la selezione di 42 professionisti per il supporto al Ministero della Giustizia – -DGCOE – attività di supporto tecnico operativo operazione “Piano Strategico Nazionale e nuovi modelli d’inclusione sociale” [DGCOE_22.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-42-professionisti-per-il-supporto-al-ministero-della-giustizia-dgcoe-attivita-di-supporto-tecnico-operativo-operazione-piano-strategico-nazionale-e-nuo/"
+        },
+        {
+          "title": "Avviso di selezione per il reclutamento di personale dipendente a tempo determinato e indeterminato [CDC70_22.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-di-selezione-per-il-reclutamento-di-personale-dipendente-a-tempo-determinato-e-indeterminato-cdc70_22-12-2026/"
+        }
+      ]
     },
     "consip": {
       "label": "Consip",
@@ -123,9 +136,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(319986 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
