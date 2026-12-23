@@ -1,5 +1,5 @@
 {
-  "last_check": "23/12/2026 15:15",
+  "last_check": "23/12/2026 20:58",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -203,8 +203,25 @@
     },
     "formez": {
       "label": "Formez PA",
-      "status": "unavailable",
-      "items": []
+      "status": "ok",
+      "items": [
+        {
+          "title": "0813/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=9ea5ce283da947e18db7cfd1069761fa"
+        },
+        {
+          "title": "0812/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=3b402a239de54f5395187034df331b9c"
+        },
+        {
+          "title": "0811/2026",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso?concorso_id=88aefdfb18e54630b84d95ec0c2cfc59"
+        },
+        {
+          "title": "Privacy",
+          "url": "https://www.formez.it/privacypolicy"
+        }
+      ]
     },
     "sviluppo_lavoro": {
       "label": "Sviluppo Lavoro Italia",
