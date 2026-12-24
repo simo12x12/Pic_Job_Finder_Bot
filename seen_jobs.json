@@ -138,7 +138,10 @@
     },
     "ipzs": {
       "initialized": true,
-      "seen": []
+      "seen": [
+        "ipzs:7bb0195a0dcb02ae552a7f4e",
+        "ipzs:ee023426f17e3407d57c605d"
+      ]
     },
     "pagopa": {
       "initialized": true,
@@ -426,6 +429,6 @@
       ]
     }
   },
-  "last_update": "2026-12-24T11:16:01.419713+00:00",
+  "last_update": "2026-12-24T17:45:48.452004+00:00",
   "schema_version": 23
 }
