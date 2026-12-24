@@ -1,5 +1,5 @@
 {
-  "last_check": "24/12/2026 05:01",
+  "last_check": "24/12/2026 12:15",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -59,6 +59,10 @@
       "label": "inPA",
       "status": "ok",
       "items": [
+        {
+          "title": "FUNZIONARIO SPECIALISTA IN MEDIA, COMUNICAZIONE ISTITUZIONALE E SOCIAL WEB",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5fa283986c7f4879b026dd241fc5ec4f"
+        },
         {
           "title": "1 risorsa con funzioni dirigenziali in ambito Relazioni Istituzionali (Codice TI_ DIR RELAZIONI ISTITUZIONALI)",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=feacf7f45bc642199a6d10805b5885d5"
@@ -151,8 +155,9 @@
     },
     "sace": {
       "label": "SACE",
-      "status": "ok",
-      "items": []
+      "status": "error",
+      "items": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gse": {
       "label": "GSE",
@@ -166,9 +171,8 @@
     },
     "acea": {
       "label": "Acea",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 504: Gateway Time-out"
+      "status": "ok",
+      "items": []
     },
     "italo": {
       "label": "Italo",
