@@ -41,6 +41,7 @@
         "0c0b3241852144c9bdd93a5aa92bd72c",
         "11b73d9d7a2d4b89b47f168610f630b9",
         "1c1657c7c59e485fadbfa9bcf0663eaf",
+        "2c13857cbc28461b9c8d83ee5f7ad2e8",
         "352b2bdbf18c4ec4ab20e47c94bd153f",
         "39013c59a1e4435f9f9341734c795343",
         "3a7d23a9fe0642e9a91c3828b5e46925",
@@ -72,11 +73,13 @@
         "https://www.eutalia.eu/avvisi/avviso-per-la-costituzione-di-una-long-list-di-professionisti-in-progettazione-europea-fondi-diretti-cdc70-05-06-2026",
         "https://www.eutalia.eu/avvisi/avviso-per-la-costituzione-di-una-long-list-esperti-dpce07_27-05-2025",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-1-professionista-per-il-supporto-al-dipartimento-per-le-politiche-di-coesione-pcm-progetto-rafforzamento-del-sistema-conti-pubblici-territoriali",
+        "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-19-professionisti-per-il-supporto-al-commissario-straordinario-unico-ex-d-p-c-m-del-7-agosto-2023-cod102_28-12-2026",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-3-professionisti-per-il-supporto-alla-pcm-dip-per-le-politiche-giovanili-e-il-servizio-civile-universale-dvg103-dpg003_06-11-2026",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-4-professionisti-per-il-supporto-al-dip-della-funzione-pubblica-progetto-metodi-e-strumenti-per-la-gestione-del-ciclo-formativo-nella-pa-dfp001_06-10-2",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-4-professionisti-per-il-supporto-al-ministero-delleconomia-e-delle-finanze-dipartimento-delleconomia-de-per-la-realizzazione-di-unatti",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-42-professionisti-per-il-supporto-al-ministero-della-giustizia-dgcoe-attivita-di-supporto-tecnico-operativo-operazione-piano-strategico-nazionale-e-nuo",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-5-professionisti-per-il-supporto-al-dipartimento-per-le-politiche-di-coesione-pcm-progetto-opencoesione-3-0-e-coesioneitalia-2021-2027-act301-_16-10-2026",
+        "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-esperti-tematici-a-supporto-del-progetto-centro-servizi-territoriali-cst-dpce07_cst_tem_28-12-2026",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-esperti-territoriali-per-lo-svolgimento-di-attivita-di-supporto-al-progetto-centro-servizi-territoriali-cst-dpce07_cst_ter_23-12-2026",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-n-1-professionista-per-il-supporto-a-sogei-s-p-a-in-materia-di-sanita-digitale-nellambito-del-pnrr-sog109_03-12-2026",
         "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-professionisti-a-supporto-della-struttura-di-eutalia-s-p-a-cdc70_est_23-12-2026"
@@ -429,6 +432,6 @@
       ]
     }
   },
-  "last_update": "2026-12-28T10:04:25.311439+00:00",
+  "last_update": "2026-12-28T20:45:08.148731+00:00",
   "schema_version": 23
 }

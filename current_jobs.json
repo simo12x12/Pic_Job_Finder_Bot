@@ -1,16 +1,68 @@
 {
-  "last_check": "28/12/2026 11:02",
+  "last_check": "28/12/2026 21:43",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": [
+        {
+          "title": "Sales Manager",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---La-Spezia---Valdilocchi/Sales-Manager_R0036174"
+        },
+        {
+          "title": "CYS - Proposal Engineer - POF",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Firenze---Campi-Bisenzio/CYS---Proposal-Engineer---POF_R0036411"
+        },
+        {
+          "title": "CYS - SALES MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---SALES-MANAGER---MK-S_R0036182"
+        },
+        {
+          "title": "ELI-Marketing Analytics",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI-Marketing-Analytics_R0035955"
+        },
+        {
+          "title": "ELI - Sales Engineer",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035714-1"
+        },
+        {
+          "title": "ELI - Sales Engineer",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035712-1"
+        },
+        {
+          "title": "CYS - PROPOSAL ENGINEER - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540"
+        },
+        {
+          "title": "EDGEWING - GCAP - Processes & Governance Manager (UK - Reading)",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/GCAP---Processes---Governance-Manager--UK---Reading-_R0025101"
+        },
+        {
+          "title": "VEL - addetto/a Communication Management",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/VEL---addetto-a-Communication-Management_R0033261"
+        },
+        {
+          "title": "CYS - ACCOUNT MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081"
+        },
+        {
+          "title": "CYS - Proposal Engineer - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Genova---Fiumara/CYS---Proposal-Engineer---SEU_R0027244-1"
+        },
+        {
+          "title": "CYS - BID MANAGER - CIE",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430"
+        }
+      ]
     },
     "inpa": {
       "label": "inPA",
       "status": "ok",
       "items": [
+        {
+          "title": "Funzionario Comunicazione Istituzionale",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2c13857cbc28461b9c8d83ee5f7ad2e8"
+        },
         {
           "title": "FUNZIONARIO SPECIALISTA IN MEDIA, COMUNICAZIONE ISTITUZIONALE E SOCIAL WEB",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=5fa283986c7f4879b026dd241fc5ec4f"
@@ -34,8 +86,16 @@
       "status": "ok",
       "items": [
         {
+          "title": "Avviso per la selezione di esperti tematici a supporto del progetto “Centro Servizi Territoriali – CST” [DPCE07_CST_TEM_28.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-esperti-tematici-a-supporto-del-progetto-centro-servizi-territoriali-cst-dpce07_cst_tem_28-12-2026/"
+        },
+        {
           "title": "Avviso per la selezione di esperti territoriali per lo svolgimento di attività di supporto al progetto “Centro Servizi Territoriali – CST” [DPCE07_CST_TER_23.12.2026]",
           "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-esperti-territoriali-per-lo-svolgimento-di-attivita-di-supporto-al-progetto-centro-servizi-territoriali-cst-dpce07_cst_ter_23-12-2026/"
+        },
+        {
+          "title": "Avviso per la selezione di 19 professionisti per il supporto al Commissario Straordinario Unico ex D.P.C.M. del 7 agosto 2023 [COD102_28.12.2026]",
+          "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-19-professionisti-per-il-supporto-al-commissario-straordinario-unico-ex-d-p-c-m-del-7-agosto-2023-cod102_28-12-2026/"
         },
         {
           "title": "Avviso per la selezione di professionisti a supporto della struttura di Eutalia S.p.A. [CDC70_EST_23.12.2026]",
@@ -48,18 +108,13 @@
         {
           "title": "ERRATA CORRIGE – Avviso per la selezione di 42 professionisti per il supporto al Ministero della Giustizia – DGCOE – attività di supporto tecnico operativo operazione “Piano Strategico Nazionale e nuovi modelli d’inclusione sociale” [DGCOE_22.12.2026]",
           "url": "https://www.eutalia.eu/avvisi/avviso-per-la-selezione-di-42-professionisti-per-il-supporto-al-ministero-della-giustizia-dgcoe-attivita-di-supporto-tecnico-operativo-operazione-piano-strategico-nazionale-e-nuo/"
-        },
-        {
-          "title": "Avviso di selezione per il reclutamento di personale dipendente a tempo determinato e indeterminato [CDC70_22.12.2026]",
-          "url": "https://www.eutalia.eu/avvisi/avviso-di-selezione-per-il-reclutamento-di-personale-dipendente-a-tempo-determinato-e-indeterminato-cdc70_22-12-2026/"
         }
       ]
     },
     "consip": {
       "label": "Consip",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 502: Bad Gateway"
+      "status": "ok",
+      "items": []
     },
     "sogei": {
       "label": "Sogei",
@@ -149,9 +204,8 @@
     },
     "sna": {
       "label": "SNA",
-      "status": "error",
-      "items": [],
-      "error": "IncompleteRead(320426 bytes read)"
+      "status": "ok",
+      "items": []
     },
     "tagliacarne": {
       "label": "Centro Studi Tagliacarne",
