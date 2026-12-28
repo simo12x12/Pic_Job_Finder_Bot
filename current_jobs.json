@@ -1,11 +1,59 @@
 {
-  "last_check": "27/12/2026 23:51",
+  "last_check": "28/12/2026 03:26",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
-      "status": "error",
-      "items": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "items": [
+        {
+          "title": "Sales Manager",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---La-Spezia---Valdilocchi/Sales-Manager_R0036174"
+        },
+        {
+          "title": "CYS - Proposal Engineer - POF",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Firenze---Campi-Bisenzio/CYS---Proposal-Engineer---POF_R0036411"
+        },
+        {
+          "title": "CYS - SALES MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---SALES-MANAGER---MK-S_R0036182"
+        },
+        {
+          "title": "ELI-Marketing Analytics",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI-Marketing-Analytics_R0035955"
+        },
+        {
+          "title": "ELI - Sales Engineer",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035714-1"
+        },
+        {
+          "title": "ELI - Sales Engineer",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Varese---Cascina-Costa/ELI---Sales-Engineer_R0035712-1"
+        },
+        {
+          "title": "CYS - PROPOSAL ENGINEER - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540"
+        },
+        {
+          "title": "EDGEWING - GCAP - Processes & Governance Manager (UK - Reading)",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/GCAP---Processes---Governance-Manager--UK---Reading-_R0025101"
+        },
+        {
+          "title": "VEL - addetto/a Communication Management",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Torino---Cso-Francia/VEL---addetto-a-Communication-Management_R0033261"
+        },
+        {
+          "title": "CYS - ACCOUNT MANAGER - MK&S",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---ACCOUNT-MANAGER---MK-S_R0031081"
+        },
+        {
+          "title": "CYS - Proposal Engineer - SEU",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Genova---Fiumara/CYS---Proposal-Engineer---SEU_R0027244-1"
+        },
+        {
+          "title": "CYS - BID MANAGER - CIE",
+          "url": "https://leonardocompany.wd3.myworkdayjobs.com/it-IT/LeonardoCareerSite/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430"
+        }
+      ]
     },
     "inpa": {
       "label": "inPA",
@@ -78,16 +126,7 @@
     "ipzs": {
       "label": "IPZS",
       "status": "ok",
-      "items": [
-        {
-          "title": "t/go/home-search/9035655/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"job-listing__link\" data-sf-ec-immutable=\"\"> Tutte le posizioni aperte Roma, IT Senior Manager - Coordinamento e Relazioni Istituzionali SAM Candidature aperte dal 20/12/2026 al 27/12/2026 Scopri Roma, IT Innovation Specialis",
-          "url": "https://www.recruiting.ipzs.it/job/Roma-N_-1-Senior-Manager-Coordinamento-e-Relazioni-Istituzionali-SAM/1381840055"
-        },
-        {
-          "title": "M/1381840055/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"job-listing__link\" aria-label=\"Scopri su Senior Manager - Coordinamento e Relazioni Istituzionali SAM\"> Scopri Roma, IT Innovation Specialist Technical Product Specialist - Security & Identity Documents Candidature aperte dal 09/12/2026",
-          "url": "https://www.recruiting.ipzs.it/job/Roma-n_-1-Innovation-Specialist-Technical-Product-Specialist-Security-&-Identity-Documents/1378491755"
-        }
-      ]
+      "items": []
     },
     "pagopa": {
       "label": "PagoPA",
