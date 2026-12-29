@@ -1,5 +1,5 @@
 {
-  "last_check": "29/12/2026 11:54",
+  "last_check": "29/12/2026 19:21",
   "sources": {
     "leonardo": {
       "label": "Leonardo",
@@ -11,6 +11,10 @@
       "label": "inPA",
       "status": "ok",
       "items": [
+        {
+          "title": "ISTRUTTORE COMUNICAZIONE",
+          "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=e189e66b88f0423abd915e07f761bbff"
+        },
         {
           "title": "Funzionario Comunicazione Istituzionale",
           "url": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=2c13857cbc28461b9c8d83ee5f7ad2e8"
@@ -111,7 +115,12 @@
     "bmti": {
       "label": "BMTI",
       "status": "ok",
-      "items": []
+      "items": [
+        {
+          "title": "Proc. 47 PC AFIT 10",
+          "url": "https://www.bmti.it/wp-content/uploads/2026/12/Proc.-47_PC_AFIT_10.pdf"
+        }
+      ]
     },
     "sace": {
       "label": "SACE",
@@ -267,9 +276,8 @@
     },
     "inapp": {
       "label": "INAPP",
-      "status": "error",
-      "items": [],
-      "error": "The read operation timed out"
+      "status": "ok",
+      "items": []
     },
     "cdp": {
       "label": "CDP",
