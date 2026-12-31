@@ -12,6 +12,7 @@
         "/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-EGNINEER---CIE_R0023430",
         "/job/IT---Roma---Via-Laurentina/CYS---PROPOSAL-ENGINEER---SEU_R0035540",
         "/job/IT---Roma---Via-Laurentina/CYS---SALES-MANAGER---MK-S_R0036182",
+        "/job/IT---Roma---Via-Laurentina/CYS---Sales-Manager---MK-S_R0036253",
         "/job/IT---Roma---Via-Laurentina/CYS-Cyber-Proposal-Engineer-GCSC_R0023732",
         "/job/IT---Roma---Via-Tiburtina--KM12400/BID-MANAGER_R0029495",
         "/job/IT---Roma---Via-Tiburtina--KM12400/Marketing---Sales-Manager_R0026004",
@@ -53,6 +54,7 @@
         "7ddaac05d0c04f168fdd48f1e01b399c",
         "8619e42f47b144d89ec2f428ac9ad402",
         "8972a8de33584753aef3cb04b324191c",
+        "970a20da644c4fcb926263a0ac1c7b98",
         "99fdb54822064c8cad7de47eaa79d680",
         "9c571867026946b1b80d715a6c870f68",
         "a3188b06b21345bda969a597f70d89a4",
@@ -436,6 +438,6 @@
       ]
     }
   },
-  "last_update": "2026-12-31T11:43:40.303153+00:00",
+  "last_update": "2026-12-31T19:01:32.833365+00:00",
   "schema_version": 23
 }
